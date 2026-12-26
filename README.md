@@ -1,8 +1,8 @@
 # Charred-Miso Ramen
 
-[![License: MIT](https://img.shields.io/github/license/lrsx163/ramen-bowl-dec26)](https://github.com/lrsx163/ramen-bowl-dec26/blob/main/LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/lrsx163/ramen-bowl-dec26)](https://github.com/lrsx163/ramen-bowl-dec26/commits/main)
-[![Top language](https://img.shields.io/github/languages/top/lrsx163/ramen-bowl-dec26)](https://github.com/lrsx163/ramen-bowl-dec26)
+[![make.fun · u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
+[![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/lrsx163/ramen-bowl-dec26/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
+[![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/lrsx163/ramen-bowl-dec26/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
 
 A one-line recipe for the perfect bowl of ramen, written to
 `/output/entry.txt` by `main.py`.
